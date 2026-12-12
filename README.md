@@ -12,3 +12,7 @@
 ![Изображение](/images/4.PNG)
 ![Изображение](/images/5.PNG)
 ![Изображение](/images/6.PNG)<br><br>
+
+---
+
+📂 **Кейс с описанием и скриншотами:** [sergkl.ru/ru/work/ai-image-bot](https://sergkl.ru/ru/work/ai-image-bot/) · Автор — Сергей Клюйков, портфолио: [sergkl.ru](https://sergkl.ru/ru/)
